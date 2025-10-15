@@ -1,0 +1,8 @@
+{
+  "email": "student@example.com",
+  "secret": "itsmeyrr",
+  "task": "captcha-solver",
+  "round": 1,
+  "nonce": "ab12",
+  "evaluation_url": "https://example.com/notify"
+}
